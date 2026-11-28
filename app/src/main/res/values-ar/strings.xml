@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TOON WORLD</string>
+    <string name="app_tagline">عوالم أصلية. بكل لغة.</string>
+    <string name="nav_home">الرئيسية</string>
+    <string name="nav_discover">استكشاف</string>
+    <string name="nav_library">قائمتي</string>
+    <string name="nav_settings">الإعدادات</string>
+    <string name="action_watch_now">شاهد الآن</string>
+    <string name="action_resume">استئناف</string>
+    <string name="action_favorite_add">إضافة إلى المفضلة</string>
+    <string name="action_favorite_remove">إزالة من المفضلة</string>
+    <string name="badge_demo_content">معاينة تجريبية</string>
+    <string name="badge_published_content">منشور</string>
+    <string name="error_catalog_load">تعذر تحميل كتالوج الرسوم المتحركة. يرجى المحاولة مرة أخرى.</string>
+    <string name="error_video_source_missing">لا يوجد رابط فيديو مباشر مهيأ لهذه الحلقة التجريبية بعد. أضف بثاً حقيقياً في إدارة المحتوى.</string>
+</resources>

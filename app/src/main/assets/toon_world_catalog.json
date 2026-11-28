@@ -1,0 +1,465 @@
+{
+  "schemaVersion": 1,
+  "environmentLabel": "DEMO_BUNDLE",
+  "updatedAt": "2026-11-27",
+  "series": [
+    {
+      "id": "secret_kingdom",
+      "title": "The Secret Kingdom",
+      "titleLocalized": {
+        "en": "The Secret Kingdom",
+        "hi": "द सीक्रेट किंगडम",
+        "ar": "المملكة السرية"
+      },
+      "tagline": "Beyond the emerald clouds lies a song only the brave can hear.",
+      "taglineLocalized": {
+        "en": "Beyond the emerald clouds lies a song only the brave can hear.",
+        "hi": "नीले बादलों के पार एक ऐसा गीत गूँजता है जिसे केवल बहादुर ही सुन सकते हैं।",
+        "ar": "وراء الغيوم الزمردية لحنٌ لا يسمعه إلا الشجعان."
+      },
+      "synopsis": "Young cartographer Lyra and her crystal-winged fox Pip discover a glowing lantern map pointing toward the floating archipelago of Aurelia, where ancient clockwork guardians keep forgotten melodies alive.",
+      "synopsisLocalized": {
+        "en": "Young cartographer Lyra and her crystal-winged fox Pip discover a glowing lantern map pointing toward the floating archipelago of Aurelia, where ancient clockwork guardians keep forgotten melodies alive.",
+        "hi": "युवा मानचित्रकार लायरा और उसकी क्रिस्टल-पंखों वाली लोमड़ी पिप को एक चमकते लालटेन का नक्शा मिलता है जो उन्हें तैरते द्वीप ऑरेलिया की ओर ले जाता है।",
+        "ar": "تكتشف رسامة الخرائط الشابة لايرا وثعلبها ذو الأجنحة البلورية بيب خريطة فانوس مضيء تقودهما إلى أرخبيل أوريليا العائم."
+      },
+      "categories": ["FANTASY", "ADVENTURE", "MYSTERY", "FAMILY"],
+      "ageRating": "TV-Y7",
+      "releaseYear": 2026,
+      "isFeatured": true,
+      "artworkKey": "secret_kingdom",
+      "thumbnailUrl": null,
+      "contentStatus": "DEMO",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1: The Lantern Isles",
+          "titleLocalized": {
+            "en": "Season 1: The Lantern Isles",
+            "hi": "सीज़न 1: लालटेन द्वीप",
+            "ar": "الموسم ١: جزر الفانوس"
+          },
+          "episodes": [
+            {
+              "id": "sk_s1_e1",
+              "seriesId": "secret_kingdom",
+              "seasonNumber": 1,
+              "episodeNumber": 1,
+              "title": "The Lantern Gate",
+              "titleLocalized": {
+                "en": "The Lantern Gate",
+                "hi": "लालटेन का द्वार",
+                "ar": "بوابة الفانوس"
+              },
+              "synopsis": "Lyra awakens the Whispering Lantern in her grandmother's attic and opens the sky-bridge to Aurelia.",
+              "synopsisLocalized": {
+                "en": "Lyra awakens the Whispering Lantern in her grandmother's attic and opens the sky-bridge to Aurelia.",
+                "hi": "लायरा अपनी दादी की अटारी में फुसफुसाती लालटेन जगाती है और ऑरेलिया का आसमानी पुल खोलती है।",
+                "ar": "توقظ لايرا الفانوس الهامس في علية جدتها وتفتح جسر السماء نحو أوريليا."
+              },
+              "durationMinutes": 22,
+              "releaseDate": "2026-10-04",
+              "isPopular": true,
+              "isRecentlyAdded": true,
+              "artworkKey": "secret_kingdom",
+              "thumbnailUrl": null,
+              "contentStatus": "DEMO",
+              "mediaSource": {
+                "streamUrl": null,
+                "streamFormat": "UNCONFIGURED",
+                "sourceNotes": "Demo episode metadata. Attach an HLS (.m3u8), DASH (.mpd), or MP4 stream and audio/subtitle files in Studio CMS.",
+                "audioTracks": [],
+                "subtitleTracks": []
+              }
+            },
+            {
+              "id": "sk_s1_e2",
+              "seriesId": "secret_kingdom",
+              "seasonNumber": 1,
+              "episodeNumber": 2,
+              "title": "Whispering Cloud-Forest",
+              "titleLocalized": {
+                "en": "Whispering Cloud-Forest",
+                "hi": "फुसफुसाता बादल-जंगल",
+                "ar": "غابة السحاب الهامسة"
+              },
+              "synopsis": "Navigating drifting moss islands, Lyra and Pip rescue a stranded cloud-weaver and decode the first crest.",
+              "synopsisLocalized": {
+                "en": "Navigating drifting moss islands, Lyra and Pip rescue a stranded cloud-weaver and decode the first crest.",
+                "hi": "तैरते काई द्वीपों के बीच, लायरा और पिप एक बादल-बुनकर को बचाते हैं और पहला प्रतीक सुलझाते हैं।",
+                "ar": "أثناء الإبحار بين جزر الطحالب العائمة، تنقذ لايرا وبيب نساج السحاب ويفكان شيفرة الشعار الأول."
+              },
+              "durationMinutes": 23,
+              "releaseDate": "2026-10-11",
+              "isPopular": true,
+              "isRecentlyAdded": false,
+              "artworkKey": "secret_kingdom",
+              "thumbnailUrl": null,
+              "contentStatus": "DEMO",
+              "mediaSource": {
+                "streamUrl": null,
+                "streamFormat": "UNCONFIGURED",
+                "sourceNotes": "Demo episode metadata. No stream or audio/subtitle tracks attached yet.",
+                "audioTracks": [],
+                "subtitleTracks": []
+              }
+            },
+            {
+              "id": "sk_s1_e3",
+              "seriesId": "secret_kingdom",
+              "seasonNumber": 1,
+              "episodeNumber": 3,
+              "title": "The Clockwork Ferryman",
+              "titleLocalized": {
+                "en": "The Clockwork Ferryman",
+                "hi": "घड़ीसाज़ नाविक",
+                "ar": "الملاح الآلي"
+              },
+              "synopsis": "At Silvermist Harbor, an eccentric brass automaton challenges the duo to a riddle duel before granting passage.",
+              "synopsisLocalized": {
+                "en": "At Silvermist Harbor, an eccentric brass automaton challenges the duo to a riddle duel before granting passage.",
+                "hi": "सिल्वरमिस्ट बंदरगाह पर, एक अनोखा पीतल का यंत्र उन्हें आगे जाने से पहले पहेली की चुनौती देता है।",
+                "ar": "في ميناء الضباب الفضي، يتحدى إنسان آلي نحاسي غريب الأطوار الثنائي في مبارزة ألغاز قبل السماح بالعبور."
+              },
+              "durationMinutes": 21,
+              "releaseDate": "2026-10-18",
+              "isPopular": false,
+              "isRecentlyAdded": true,
+              "artworkKey": "secret_kingdom",
+              "thumbnailUrl": null,
+              "contentStatus": "DEMO",
+              "mediaSource": {
+                "streamUrl": null,
+                "streamFormat": "UNCONFIGURED",
+                "sourceNotes": "Demo episode metadata. No stream or audio/subtitle tracks attached yet.",
+                "audioTracks": [],
+                "subtitleTracks": []
+              }
+            }
+          ]
+        },
+        {
+          "seasonNumber": 2,
+          "title": "Season 2: Crown of Echoes",
+          "titleLocalized": {
+            "en": "Season 2: Crown of Echoes",
+            "hi": "सीज़न 2: प्रतिध्वनि का मुकुट",
+            "ar": "الموسم ٢: تاج الأصداء"
+          },
+          "episodes": [
+            {
+              "id": "sk_s2_e1",
+              "seriesId": "secret_kingdom",
+              "seasonNumber": 2,
+              "episodeNumber": 1,
+              "title": "Beyond the Emerald Rift",
+              "titleLocalized": {
+                "en": "Beyond the Emerald Rift",
+                "hi": "नीलम दरार के पार",
+                "ar": "ما وراء الصدع الزمردي"
+              },
+              "synopsis": "A comet fractures the upper cloud-sea, revealing an uncharted sanctuary hidden for a thousand years.",
+              "synopsisLocalized": {
+                "en": "A comet fractures the upper cloud-sea, revealing an uncharted sanctuary hidden for a thousand years.",
+                "hi": "एक धूमकेतु ऊपरी बादल-सागर को चीरता है, जिससे हज़ार साल से छिपा एक अनदेखा आश्रय प्रकट होता है।",
+                "ar": "يشق مذنب بحر السحاب العلوي، كاشفاً عن ملاذ مجهول ظل مخفياً لألف عام."
+              },
+              "durationMinutes": 24,
+              "releaseDate": "2026-11-15",
+              "isPopular": true,
+              "isRecentlyAdded": true,
+              "artworkKey": "secret_kingdom",
+              "thumbnailUrl": null,
+              "contentStatus": "DEMO",
+              "mediaSource": {
+                "streamUrl": null,
+                "streamFormat": "UNCONFIGURED",
+                "sourceNotes": "Demo episode metadata. No stream or audio/subtitle tracks attached yet.",
+                "audioTracks": [],
+                "subtitleTracks": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "starlight_mechanics",
+      "title": "Starlight Mechanics",
+      "titleLocalized": {
+        "en": "Starlight Mechanics",
+        "hi": "स्टारलाइट मैकेनिक्स",
+        "ar": "ميكانيكيو ضوء النجوم"
+      },
+      "tagline": "Every broken gizmo is just a hero waiting for a wrench.",
+      "taglineLocalized": {
+        "en": "Every broken gizmo is just a hero waiting for a wrench.",
+        "hi": "हर टूटा हुआ यंत्र बस एक हीरो है जिसे सही रिंच का इंतज़ार है।",
+        "ar": "كل جهاز معطل هو بطل ينتظر لمسة صيانة."
+      },
+      "synopsis": "Sibling inventors Zoya and Milo run Sky-Deck Garage 9 with their bouncy hover-drone Blip, turning runaway inventions into hilarious high-flying rescues.",
+      "synopsisLocalized": {
+        "en": "Sibling inventors Zoya and Milo run Sky-Deck Garage 9 with their bouncy hover-drone Blip, turning runaway inventions into hilarious high-flying rescues.",
+        "hi": "आविष्कारक भाई-बहन ज़ोया और माइलो अपने चंचल रोबोट ब्लिप के साथ स्काई-डेक गैरेज 9 चलाते हैं और मज़ेदार बचाव अभियान करते हैं।",
+        "ar": "يدير الشقيقان المخترعان زويا وميلو ورشة السماء ٩ مع الروبوت المرح بليب، ليحولا الاختراعات الهاربة إلى مهمات إنقاذ طائرة."
+      },
+      "categories": ["COMEDY", "ACTION", "ADVENTURE"],
+      "ageRating": "TV-Y7",
+      "releaseYear": 2026,
+      "isFeatured": true,
+      "artworkKey": "starlight_mechanics",
+      "thumbnailUrl": null,
+      "contentStatus": "DEMO",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1: Sky-Deck Chaos",
+          "titleLocalized": {
+            "en": "Season 1: Sky-Deck Chaos",
+            "hi": "सीज़न 1: स्काई-डेक धमाल",
+            "ar": "الموسم ١: فوضى منصة السماء"
+          },
+          "episodes": [
+            {
+              "id": "sm_s1_e1",
+              "seriesId": "starlight_mechanics",
+              "seasonNumber": 1,
+              "episodeNumber": 1,
+              "title": "The Anti-Gravity Toaster",
+              "titleLocalized": {
+                "en": "The Anti-Gravity Toaster",
+                "hi": "उड़ने वाला टोस्टर",
+                "ar": "محمصة الخبز الطائرة"
+              },
+              "synopsis": "Milo's breakfast upgrade accidentally lifts the entire sky-dock into orbit, and Zoya has ten minutes to reel it back.",
+              "synopsisLocalized": {
+                "en": "Milo's breakfast upgrade accidentally lifts the entire sky-dock into orbit, and Zoya has ten minutes to reel it back.",
+                "hi": "माइलो का नाश्ता प्रयोग गलती से पूरे स्काई-डॉक को कक्षा में उड़ा देता है और ज़ोया के पास इसे वापस लाने के लिए केवल दस मिनट हैं।",
+                "ar": "ترفع تجربة ميلو الصباحية رصيف السماء بأكمله إلى المدار بالخطأ، ولدى زويا عشر دقائق لإعادته."
+              },
+              "durationMinutes": 14,
+              "releaseDate": "2026-11-01",
+              "isPopular": true,
+              "isRecentlyAdded": true,
+              "artworkKey": "starlight_mechanics",
+              "thumbnailUrl": null,
+              "contentStatus": "DEMO",
+              "mediaSource": {
+                "streamUrl": null,
+                "streamFormat": "UNCONFIGURED",
+                "audioTracks": [],
+                "subtitleTracks": []
+              }
+            },
+            {
+              "id": "sm_s1_e2",
+              "seriesId": "starlight_mechanics",
+              "seasonNumber": 1,
+              "episodeNumber": 2,
+              "title": "Turbo Bubble Derby",
+              "titleLocalized": {
+                "en": "Turbo Bubble Derby",
+                "hi": "टर्बो बबल रेस",
+                "ar": "سباق الفقاعات السريع"
+              },
+              "synopsis": "Entered in the Cloud-Cup race, Zoya's plasma-powered scooter faces a mischievous swarm of magnet drones.",
+              "synopsisLocalized": {
+                "en": "Entered in the Cloud-Cup race, Zoya's plasma-powered scooter faces a mischievous swarm of magnet drones.",
+                "hi": "क्लाउड-कप रेस में ज़ोया का प्लाज़्मा स्कूटर शरारती चुंबकीय ड्रोन के झुंड का सामना करता है।",
+                "ar": "في سباق كأس السحاب، يواجه سكوتر زويا سرباً مشاكساً من طائرات المغناطيس."
+              },
+              "durationMinutes": 15,
+              "releaseDate": "2026-11-10",
+              "isPopular": true,
+              "isRecentlyAdded": true,
+              "artworkKey": "starlight_mechanics",
+              "thumbnailUrl": null,
+              "contentStatus": "DEMO",
+              "mediaSource": {
+                "streamUrl": null,
+                "streamFormat": "UNCONFIGURED",
+                "audioTracks": [],
+                "subtitleTracks": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "banyan_tales",
+      "title": "Banyan Tales",
+      "titleLocalized": {
+        "en": "Banyan Tales",
+        "hi": "बरगद की कहानियाँ",
+        "ar": "حكايات شجرة البانيان"
+      },
+      "tagline": "Every lantern holds a clue, and every riddle tells a story.",
+      "taglineLocalized": {
+        "en": "Every lantern holds a clue, and every riddle tells a story.",
+        "hi": "हर लालटेन में एक सुराग छिपा है, और हर पहेली एक कहानी सुनाती है।",
+        "ar": "كل فانوس يحمل دليلاً، وكل لغز يروي حكاية."
+      },
+      "synopsis": "From their cozy treehouse library inside an ancient banyan tree, young sleuth Kabir and witty talking myna bird Tara crack gentle neighborhood mysteries.",
+      "synopsisLocalized": {
+        "en": "From their cozy treehouse library inside an ancient banyan tree, young sleuth Kabir and witty talking myna bird Tara crack gentle neighborhood mysteries.",
+        "hi": "एक प्राचीन बरगद के पेड़ में बनी पुस्तकालय से, युवा जासूस कबीर और चतुर मैना तारा मोहल्ले के रहस्य सुलझाते हैं।",
+        "ar": "من مكتبتهما الدافئة داخل شجرة بانيان قديمة، يحل المحقق الصغير كبير والعصفورة الذكية تارا ألغاز الحي الممتعة."
+      },
+      "categories": ["MYSTERY", "FAMILY", "COMEDY"],
+      "ageRating": "TV-G",
+      "releaseYear": 2026,
+      "isFeatured": false,
+      "artworkKey": "banyan_tales",
+      "thumbnailUrl": null,
+      "contentStatus": "DEMO",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1: Lantern Clues",
+          "titleLocalized": {
+            "en": "Season 1: Lantern Clues",
+            "hi": "सीज़न 1: लालटेन के सुराग",
+            "ar": "الموسم ١: أدلة الفانوس"
+          },
+          "episodes": [
+            {
+              "id": "bt_s1_e1",
+              "seriesId": "banyan_tales",
+              "seasonNumber": 1,
+              "episodeNumber": 1,
+              "title": "The Vanishing Moon-Chime",
+              "titleLocalized": {
+                "en": "The Vanishing Moon-Chime",
+                "hi": "गायब हुई चाँद-घंटी",
+                "ar": "جرس القمر المختفي"
+              },
+              "synopsis": "When the village courtyard's singing chime disappears before the festival, Kabir follows glowing pollen footprints.",
+              "synopsisLocalized": {
+                "en": "When the village courtyard's singing chime disappears before the festival, Kabir follows glowing pollen footprints.",
+                "hi": "त्योहार से पहले गाँव की संगीतमय घंटी गायब होने पर, कबीर चमकते पराग के निशानों का पीछा करता है।",
+                "ar": "عندما يختفي جرس الساحة المغني قبل المهرجان، يتتبع كبير آثار حبوب اللقاح المضيئة."
+              },
+              "durationMinutes": 18,
+              "releaseDate": "2026-10-22",
+              "isPopular": true,
+              "isRecentlyAdded": false,
+              "artworkKey": "banyan_tales",
+              "thumbnailUrl": null,
+              "contentStatus": "DEMO",
+              "mediaSource": {
+                "streamUrl": null,
+                "streamFormat": "UNCONFIGURED",
+                "audioTracks": [],
+                "subtitleTracks": []
+              }
+            },
+            {
+              "id": "bt_s1_e2",
+              "seriesId": "banyan_tales",
+              "seasonNumber": 1,
+              "episodeNumber": 2,
+              "title": "Secret of the Inkwell Owl",
+              "titleLocalized": {
+                "en": "Secret of the Inkwell Owl",
+                "hi": "स्याही उल्लू का रहस्य",
+                "ar": "سر بومة المحبرة"
+              },
+              "synopsis": "A mischievous calligraphy brush starts painting doors onto library shelves, leading into a hidden garden.",
+              "synopsisLocalized": {
+                "en": "A mischievous calligraphy brush starts painting doors onto library shelves, leading into a hidden garden.",
+                "hi": "एक जादुई ब्रश पुस्तकालय की अलमारियों पर दरवाज़े बनाने लगता है, जो एक छिपे बगीचे तक जाते हैं।",
+                "ar": "تبدأ فرشاة خط مشاكسة برسم أبواب على رفوف المكتبة تقود إلى حديقة سرية."
+              },
+              "durationMinutes": 19,
+              "releaseDate": "2026-11-18",
+              "isPopular": false,
+              "isRecentlyAdded": true,
+              "artworkKey": "banyan_tales",
+              "thumbnailUrl": null,
+              "contentStatus": "DEMO",
+              "mediaSource": {
+                "streamUrl": null,
+                "streamFormat": "UNCONFIGURED",
+                "audioTracks": [],
+                "subtitleTracks": []
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "tidecaller_twins",
+      "title": "Tidecaller Twins",
+      "titleLocalized": {
+        "en": "Tidecaller Twins",
+        "hi": "लहरों के जुड़वाँ रक्षक",
+        "ar": "توأم نداء المد"
+      },
+      "tagline": "Twin moons rise. One ocean calls.",
+      "taglineLocalized": {
+        "en": "Twin moons rise. One ocean calls.",
+        "hi": "जुड़वाँ चाँद उगते हैं, और सागर पुकारता है।",
+        "ar": "يشرق القمران التوأمان، وينادي المحيط."
+      },
+      "synopsis": "Ocean guardians Coral and Kai ride their gentle bioluminescent coral-whale Lumina to protect deep-sea reefs and ancient sunken temples.",
+      "synopsisLocalized": {
+        "en": "Ocean guardians Coral and Kai ride their gentle bioluminescent coral-whale Lumina to protect deep-sea reefs and ancient sunken temples.",
+        "hi": "सागर रक्षक कोरल और काई अपनी चमकती व्हेल ल्यूमिना के साथ गहरे समुद्र की मूंगा चट्टानों की रक्षा करते हैं।",
+        "ar": "يمتطي حارسا المحيط كورال وكاي الحوت المرجاني المضيء لومينا لحماية الشعاب المرجانية والمعابد الغارقة."
+      },
+      "categories": ["ADVENTURE", "FANTASY", "ACTION"],
+      "ageRating": "TV-Y7",
+      "releaseYear": 2026,
+      "isFeatured": true,
+      "artworkKey": "tidecaller_twins",
+      "thumbnailUrl": null,
+      "contentStatus": "DEMO",
+      "seasons": [
+        {
+          "seasonNumber": 1,
+          "title": "Season 1: Twin Moons",
+          "titleLocalized": {
+            "en": "Season 1: Twin Moons",
+            "hi": "सीज़न 1: जुड़वाँ चाँद",
+            "ar": "الموسم ١: القمران التوأمان"
+          },
+          "episodes": [
+            {
+              "id": "tt_s1_e1",
+              "seriesId": "tidecaller_twins",
+              "seasonNumber": 1,
+              "episodeNumber": 1,
+              "title": "Song of the Coral Whale",
+              "titleLocalized": {
+                "en": "Song of the Coral Whale",
+                "hi": "मूंगा व्हेल का गीत",
+                "ar": "أغنية الحوت المرجاني"
+              },
+              "synopsis": "When the Reef Beacon dims under an eclipse of the twin moons, Coral and Kai dive with Lumina to rekindle its pearl core.",
+              "synopsisLocalized": {
+                "en": "When the Reef Beacon dims under an eclipse of the twin moons, Coral and Kai dive with Lumina to rekindle its pearl core.",
+                "hi": "जब जुड़वाँ चाँद के ग्रहण में रीफ़ बीकन धुंधला पड़ता है, तो कोरल और काई ल्यूमिना के साथ मोती को फिर से जगाते हैं।",
+                "ar": "عندما يخفت منار الشعاب خلال خسوف القمرين التوأمين، يغوص كورال وكاي مع لومينا لإعادة إشعال قلبه اللؤلؤي."
+              },
+              "durationMinutes": 21,
+              "releaseDate": "2026-11-20",
+              "isPopular": true,
+              "isRecentlyAdded": true,
+              "artworkKey": "tidecaller_twins",
+              "thumbnailUrl": null,
+              "contentStatus": "DEMO",
+              "mediaSource": {
+                "streamUrl": null,
+                "streamFormat": "UNCONFIGURED",
+                "audioTracks": [],
+                "subtitleTracks": []
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+<resources>
+    <string name="app_name">TOON WORLD</string>
+    <string name="app_tagline">मौलिक दुनिया। हर भाषा में।</string>
+    <string name="nav_home">होम</string>
+    <string name="nav_discover">खोजें</string>
+    <string name="nav_library">मेरी सूची</string>
+    <string name="nav_settings">सेटिंग्स</string>
+    <string name="action_watch_now">अभी देखें</string>
+    <string name="action_resume">जारी रखें</string>
+    <string name="action_favorite_add">पसंदीदा में जोड़ें</string>
+    <string name="action_favorite_remove">पसंदीदा से हटाएँ</string>
+    <string name="badge_demo_content">डेमो पूर्वावलोकन</string>
+    <string name="badge_published_content">प्रकाशित</string>
+    <string name="error_catalog_load">कार्टून कैटलॉग लोड नहीं हो सका। कृपया पुनः प्रयास करें।</string>
+    <string name="error_video_source_missing">इस डेमो एपिसोड के लिए अभी कोई लाइव वीडियो URL सेट नहीं है। स्टूडियो CMS में वास्तविक स्ट्रीम जोड़ें।</string>
+</resources>

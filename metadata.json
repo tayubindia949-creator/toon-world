@@ -1,0 +1,6 @@
+{
+  "name": "TOON WORLD",
+  "description": "Premium international cartoon streaming app for Android phones, Fire Tablets, and Fire TV featuring original series The Secret Kingdom with multi-language audio and subtitles.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
